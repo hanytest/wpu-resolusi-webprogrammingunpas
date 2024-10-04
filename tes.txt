@@ -1,0 +1,7 @@
+halo pak nama saya aldy dari jakarta salam kenal saya dari sistem informasi UT jakarta ingin belajar menjadi web developer 
+
+target saya : 
+- saya membuat backend dengan golang
+- saya membuat frontend dengan framework react.js
+
+terima kasih

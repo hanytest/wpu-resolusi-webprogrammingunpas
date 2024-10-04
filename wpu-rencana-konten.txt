@@ -5,6 +5,9 @@ RENCANA KONTEN WPU
   *framework Javascript
    ^Vue
    ^React
+   ^Express
+   ^Node
+- Golang 
 - Fundamnetal data structure
 - Video tentang PHP framework
   *Laravel
