@@ -5,9 +5,10 @@ RENCANA KONTEN WPU
   *framework Javascript
    ^Vue
    ^React
+   ^Angular
 - Fundamnetal data structure
 - Video tentang PHP framework
   *Laravel
-- Interview
+- Belajar Interview dengan menggunakan bahasa Inggris
 - Vlogs
 - Python
